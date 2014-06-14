@@ -11,33 +11,33 @@ new capsule.Size([width, height])
 * `width` (**Number**) The initial width. Defaults to 0.
 * `height` (**Number**) The initial height. Defaults to 0.
 
-===
+***
 
 ### Properties
 * [width](#width)
 * [height](#height)
 
-===
+***
 
 ### Functions
 * [clone](#clone)
 * [truncate](#truncate)
 
-===
+***
 
 #### .width
-Gets or sets the width, or the vertical component, of this instance..
+Gets or sets the width, or the vertical component, of this instance.
 
 ##### Type: `Number`
 
-===
+***
 
 #### .height
 Gets or sets the height, or the horizontal component, of this instance.
 
 ##### Type: `Number`
 
-===
+***
 
 #### .clone
 Returns a deep copy of this instance.
@@ -49,7 +49,7 @@ Returns a deep copy of this instance.
 ###### Returns
 * (**capsule.Size**) A copy of this instance.
 
-===
+***
 
 #### .truncate
 Truncates the width and height values to the nearest integer.
