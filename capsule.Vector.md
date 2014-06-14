@@ -11,7 +11,7 @@ capsule.Vector([x=0, y=0])
 * `x` (**Number**) The initial x-component value. Defaults to 0.
 * `y` (**Number**) The initial y-component value. Defaults to 0.
 
-===
+***
 
 ### Properties
 * [x](#x)
@@ -20,7 +20,7 @@ capsule.Vector([x=0, y=0])
 * [length2](#length2)
 * [angle](#angle)
 
-===
+***
 
 ### Functions
 * _static_ [getDistanceBetween](#getdistancebetween)
@@ -36,21 +36,21 @@ capsule.Vector([x=0, y=0])
 * [scale](#scale)
 * [setPolar](#setpolar)
 
-===
+***
 
 #### .x
 Gets or sets the x-component of the Vector.
 
 ##### Type: `Number`
 
-===
+***
 
 #### .y
 Gets or sets the y-component of the Vector.
 
 ##### Type: `Number`
 
-===
+***
 
 #### .length
 Gets or sets the length of the Vector. Changing the length to 0 will
@@ -58,7 +58,7 @@ result in the Vector losing it's direction.
 
 ##### Type: `Number`
 
-===
+***
 
 #### .length2
 Gets the length of the Vector squared. This property is cheaper to
@@ -76,7 +76,7 @@ var vector2 = new capsule.Vector(10, 10);
 var longest = vector1.length2 > vector2.length2 ? vector1 : vector2;
 ```
 
-===
+***
 
 #### .angle
 Gets or sets the angle of the vector. Changing this property does not
@@ -84,7 +84,7 @@ have any effect if the `length` of the vector is 0.
 
 ##### Type: `Number`
 
-===
+***
 
 #### .getDistanceBetween
 Returns the distance between the two given Vectors.
@@ -100,7 +100,7 @@ Vector.getDistanceBetween(vector1, vector2)
 ###### Returns
 * (**Number**) The distance between the two Vectors.
 
-===
+***
 
 #### .getDistanceBetween2
 Returns the squared distance between the two given Vectors.
@@ -127,7 +127,7 @@ else {
 }
 ```
 
-===
+***
 
 #### .add
 Adds the `vector` to this instance.
@@ -142,7 +142,7 @@ Adds the `vector` to this instance.
 ###### Returns
 * (**capsule.Vector**) Itself.
 
-===
+***
 
 #### .clone
 Returns a deep copy of this instance.
@@ -154,7 +154,7 @@ Returns a deep copy of this instance.
 ###### Returns
 * (**capsule.Vector**) A copy of this instance.
 
-===
+***
 
 #### .cross
 Computes the magnitude of the cross product between this instance and the given vector.
@@ -169,7 +169,7 @@ Computes the magnitude of the cross product between this instance and the given 
 ###### Returns
 * (**Number**) The magnitude of the cross product.
 
-===
+***
 
 #### .dot
 Computes the dot product between this instance and the given vector.
@@ -184,7 +184,7 @@ Computes the dot product between this instance and the given vector.
 ###### Returns
 * (**Number**) The dot product.
 
-===
+***
 
 #### .getAngleBetween
 Gets the angle, in radians, between this instance and the given vector.
@@ -199,7 +199,7 @@ Gets the angle, in radians, between this instance and the given vector.
 ###### Returns
 * (**Number**) The angle between the two vectors.
 
-===
+***
 
 #### .normalize
 Turns the vector into a unit vector.
@@ -211,7 +211,7 @@ Turns the vector into a unit vector.
 ###### Returns
 * (**capsule.Vector**) Itself.
 
-===
+***
 
 #### .reverse
 Reverses the direction of vector.
@@ -223,7 +223,7 @@ Reverses the direction of vector.
 ###### Returns
 * (**capsule.Vector**) Itself.
 
-===
+***
 
 #### .rotate
 Rotates the vector by the given angle (in radians).
@@ -238,7 +238,7 @@ Rotates the vector by the given angle (in radians).
 ###### Returns
 * (**capsule.Vector**) Itself.
 
-===
+***
 
 #### .scale
 Scales the components of the vector by the given factor.
@@ -253,7 +253,7 @@ Scales the components of the vector by the given factor.
 ###### Returns
 * (**capsule.Vector**) Itself.
 
-===
+***
 
 #### .setPolar
 Sets the x and y components of the vector using a polar coordinate.
