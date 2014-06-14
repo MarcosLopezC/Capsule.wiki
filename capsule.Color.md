@@ -13,7 +13,7 @@ new capsule.Color([red, green, blue, alpha])
 * `blue` (**Number**) The initial blue value. Defaults to 0.
 * `alpha` (**Number**) The initial alpha value. Defaults to 255.
 
-===
+***
 
 ### Properties
 * [red](#red)
@@ -21,41 +21,41 @@ new capsule.Color([red, green, blue, alpha])
 * [blue](#blue)
 * [alpha](#alpha)
 
-===
+***
 
 ### Functions
 * [clone](#clone)
 * [toString](#tostring)
 
-===
+***
 
 #### .red
 Gets or sets the red value of the color.
 
 ##### Type: `Number`
 
-===
+***
 
 #### .green
 Gets or sets the green value of the color.
 
 ##### Type: `Number`
 
-===
+***
 
 #### .blue
 Gets or sets the blue value of the color.
 
 ##### Type: `Number`
 
-===
+***
 
 #### .alpha
 Gets or sets the alpha value of the color.
 
 ##### Type: `Number`
 
-===
+***
 
 #### .clone
 Returns a deep copy of this instance.
@@ -67,7 +67,7 @@ Returns a deep copy of this instance.
 ###### Returns
 * (**capsule.Color**) A copy of this instance.
 
-===
+***
 
 #### .toString
 Returns a string representation of the color in CSS RGBA format.
