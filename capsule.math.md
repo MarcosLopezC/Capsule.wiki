@@ -1,5 +1,3 @@
-# capsule.math
-
 capsule.math is a collection of useful math functions and properties for game development.
 
 ### Properties
@@ -25,115 +23,207 @@ capsule.math is a collection of useful math functions and properties for game de
 
 ===
 
-#### ANGLE_DOWN
+#### .ANGLE_DOWN
 Represents the angle of a vector, in radians, that points down.
 
 ===
 
-#### ANGLE_LEFT
+#### .ANGLE_LEFT
 Represents the angle of a vector, in radians, that points left.
 
 ===
 
-#### ANGLE_RIGHT
+#### .ANGLE_RIGHT
 Represents the angle of a vector, in radians, that points right.
 
 ===
 
-#### ANGLE_UP
+#### .ANGLE_UP
 Represents the angle of a vector, in radians, that points up.
 
 ===
 
-#### HALF_PI
+#### .HALF_PI
 Represents the value of `PI` divided 2.
 
 ===
 
-#### TAU
+#### .TAU
 Represents the value of `PI` multiplied by 2.
 
 ===
 
-#### constrain
+#### .constrain
 Constrains the given `value` to the range [`min`, `max`].
 
-`capsule.math.constrain(value, min, max)`
+```
+capsule.math.constrain(value, min, max)
+```
+
+###### Parameters
+* `value` (**Number**) The number to constrain.
+* `min` (**Number**) The lower bound of the range.
+* `max` (**Number**) The upper bound of the range.
+
+###### Returns
+* (**Number**) A value constrained in the given range.
 
 ===
 
-#### getLinearInterpolation
+#### .getLinearInterpolation
 Computes the linear interpolation of a normal value over the range [`min`, `max`].
 
-`capsule.math.getLinearInterpolation(value, min, max)`
+```
+capsule.math.getLinearInterpolation(value, min, max)
+```
+
+###### Parameters
+* `value` (**Number**) The value to interpolate.
+* `min` (**Number**) The lower bound of the range.
+* `max` (**Number**) The upper bound of the range.
+
+###### Returns
+* (**Number**) The linear interpolation over the given range.
 
 ===
 
-#### getModulus
+#### .getModulus
 Divides the `dividend` by the `divisor` and returns the modulus.
-Unlike the mod operator (`%`), which returns the remainder, this function
-returns the mathematical modulus, which is always a positive number.
+Unlike the remainder operator (`%`), this function returns the
+modulus, which is always a positive number.
 
-`capsule.math.getModulus(dividend, divisor)`
+```
+capsule.math.getModulus(dividend, divisor)
+```
+
+###### Parameters
+* `dividend` (**Number**) The dividend or numerator.
+* `divisor` (**Number**) The divisor or denominator.
+
+###### Returns
+* (**Number**) The module obtained by dividing the dividend by the divisor.
 
 ===
 
-#### getRandomAngle
+#### .getRandomAngle
 Gets a random angle, in radians.
 
-`capsule.math.getRandomAngle()`
+```
+capsule.math.getRandomAngle()
+```
+
+###### Returns
+* (**Number**) A random number in the range [0, `TAU`).
 
 ===
 
-#### getRandomInteger
+#### .getRandomInteger
 Gets a random integer in the range [`min`, `max`].
 
-`capsule.math.getRandomInteger([min=0, max=1])`
+```
+capsule.math.getRandomInteger([min=0, max=1])
+```
+
+###### Parameters
+* `min` (**Number**) The lower bound of the range. Defaults to 0.
+* `max` (**Number**) The upper bound of the range. Defaults to 1.
+
+###### Returns
+* (**Number**) A random integer in the given range.
 
 ===
 
-#### getRandomNumber
+#### .getRandomNumber
 Gets a random number in the range [`min`, `max`).
 
-`capsule.math.getRandomNumber([min=0, max=1])`
+```
+capsule.math.getRandomNumber([min=0, max=1])
+```
+
+###### Parameters
+* `min` (**Number**) The lower bound of the range. Defaults to 0.
+* `max` (**Number**) The upper bound of the range. Defaults to 1.
+
+###### Returns
+* (**Number**) A random number in the given range.
 
 ===
 
-#### isBetween
+#### .isBetween
 Determines whether the given `value` is in the range [`min`, `max].
 
-`capsule.math.isBetween(value, min, max)`
+```
+capsule.math.isBetween(value, min, max)
+```
+
+###### Parameters
+* `value` (**Number**) The value to be tested.
+* `min` (**Number**) The lower bound of the range.
+* `max` (**Number**) The upper bound of the range.
+
+###### Returns
+* (**Boolean**) A value indicating whether the value is in the given range.
 
 ===
 
-#### map
+#### .map
 Maps the given `value` from the source range to the destination range.
 The source range is [`fromMin`, `fromMax`].
 The destination range is [`toMin`, `toMax`].
 
-`capsule.math.map(value, fromMin, fromMax, toMin, toMax)`
+```
+capsule.math.map(value, fromMin, fromMax, toMin, toMax)
+```
+
+###### Parameters
+* `value` (**Number**) The value to be mapped.
+* `fromMin` (**Number**) The lower bound of the source range.
+* `fromMax` (**Number**) The upper bound of the source range.
+* `toMin` (**Number**) The lower bound of the destination range.
+* `toMax` (**Number**) The upper bound of the destination range.
+
+###### Returns
+* (**Number**) The value mapped to the given range.
 
 ===
 
-#### normalize
+#### .normalize
 Normalizes the given `value` in the range [`min`, `max`] over the range [0, 1].
 
-`capsule.math.normalize(value, min, max)`
+```
+capsule.math.normalize(value, min, max)
+```
+
+###### Parameters
+* `value` (**Number**) The value to be normalized.
+* `min` (**Number**) The lower bound of the range.
+* `max` (**Number**) The upper bound of the range.
+
+###### Returns
+* (**Number**) The normalized value.
 
 ===
 
-#### toDegrees
+#### .toDegrees
 Converts the given number, representing an angle in radians, into a number
 representing the angle is degrees.
 
-`capsule.math.toDegrees(radians)`
+```
+capsule.math.toDegrees(radians)
+```
+
+###### Returns
+* (**Number**) The angle represented in degrees.
 
 ===
 
-#### toRadians
+#### .toRadians
 Converts the given number, representing an angle in degrees, into a number
 representing the angle in radians.
 
-`capsule.math.toRadians(degrees)`
+```
+capsule.math.toRadians(degrees)
+```
 
-
+###### Returns
+* (**Number**) The angle represented in radians.
