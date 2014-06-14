@@ -1,5 +1,3 @@
-# capsule.Vector
-
 Represents a vector with two components.
 
 ### Constructor
