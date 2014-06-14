@@ -21,37 +21,49 @@ capsule.math is a collection of useful math functions and properties for game de
 * [toDegrees](#todegrees)
 * [ToRadians](#toradians)
 
-===
+***
 
 #### .ANGLE_DOWN
 Represents the angle of a vector, in radians, that points down.
 
-===
+##### Type: `Number`
+
+***
 
 #### .ANGLE_LEFT
 Represents the angle of a vector, in radians, that points left.
 
-===
+##### Type: `Number`
+
+***
 
 #### .ANGLE_RIGHT
 Represents the angle of a vector, in radians, that points right.
 
-===
+##### Type: `Number`
+
+***
 
 #### .ANGLE_UP
 Represents the angle of a vector, in radians, that points up.
 
-===
+##### Type: `Number`
+
+***
 
 #### .HALF_PI
 Represents the value of `PI` divided 2.
 
-===
+##### Type: `Number`
+
+***
 
 #### .TAU
 Represents the value of `PI` multiplied by 2.
 
-===
+##### Type: `Number`
+
+***
 
 #### .constrain
 Constrains the given `value` to the range [`min`, `max`].
@@ -68,7 +80,7 @@ capsule.math.constrain(value, min, max)
 ###### Returns
 * (**Number**) A value constrained in the given range.
 
-===
+***
 
 #### .getLinearInterpolation
 Computes the linear interpolation of a normal value over the range [`min`, `max`].
@@ -85,7 +97,7 @@ capsule.math.getLinearInterpolation(value, min, max)
 ###### Returns
 * (**Number**) The linear interpolation over the given range.
 
-===
+***
 
 #### .getModulus
 Divides the `dividend` by the `divisor` and returns the modulus.
@@ -103,7 +115,7 @@ capsule.math.getModulus(dividend, divisor)
 ###### Returns
 * (**Number**) The module obtained by dividing the dividend by the divisor.
 
-===
+***
 
 #### .getRandomAngle
 Gets a random angle, in radians.
@@ -115,7 +127,7 @@ capsule.math.getRandomAngle()
 ###### Returns
 * (**Number**) A random number in the range [0, `TAU`).
 
-===
+***
 
 #### .getRandomInteger
 Gets a random integer in the range [`min`, `max`].
@@ -131,7 +143,7 @@ capsule.math.getRandomInteger([min=0, max=1])
 ###### Returns
 * (**Number**) A random integer in the given range.
 
-===
+***
 
 #### .getRandomNumber
 Gets a random number in the range [`min`, `max`).
@@ -147,7 +159,7 @@ capsule.math.getRandomNumber([min=0, max=1])
 ###### Returns
 * (**Number**) A random number in the given range.
 
-===
+***
 
 #### .isBetween
 Determines whether the given `value` is in the range [`min`, `max].
@@ -164,7 +176,7 @@ capsule.math.isBetween(value, min, max)
 ###### Returns
 * (**Boolean**) A value indicating whether the value is in the given range.
 
-===
+***
 
 #### .map
 Maps the given `value` from the source range to the destination range.
@@ -185,7 +197,7 @@ capsule.math.map(value, fromMin, fromMax, toMin, toMax)
 ###### Returns
 * (**Number**) The value mapped to the given range.
 
-===
+***
 
 #### .normalize
 Normalizes the given `value` in the range [`min`, `max`] over the range [0, 1].
@@ -202,7 +214,7 @@ capsule.math.normalize(value, min, max)
 ###### Returns
 * (**Number**) The normalized value.
 
-===
+***
 
 #### .toDegrees
 Converts the given number, representing an angle in radians, into a number
@@ -215,7 +227,7 @@ capsule.math.toDegrees(radians)
 ###### Returns
 * (**Number**) The angle represented in degrees.
 
-===
+***
 
 #### .toRadians
 Converts the given number, representing an angle in degrees, into a number
