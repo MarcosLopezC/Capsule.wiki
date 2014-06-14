@@ -8,8 +8,8 @@ capsule.Vector([x=0, y=0])
 ```
 
 ###### Parameters
-* `x` (**Number**) The initial x-component value. Defaults to 0.
-* `y` (**Number**) The initial y-component value. Defaults to 0.
+* `x` (**Number**) The initial x-component value. Defaults to `0`.
+* `y` (**Number**) The initial y-component value. Defaults to `0`.
 
 ***
 
