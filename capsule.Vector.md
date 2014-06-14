@@ -80,7 +80,7 @@ var longest = vector1.length2 > vector2.length2 ? vector1 : vector2;
 
 #### .angle
 Gets or sets the angle of the vector. Changing this property does not
-have any effect if the `length` of the vector is 0.
+have any effect if the `length` of the vector is `0`.
 
 ##### Type: `Number`
 
