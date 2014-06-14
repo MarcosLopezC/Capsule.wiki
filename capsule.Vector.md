@@ -62,7 +62,7 @@ compute than [length](#length). Use this property if you're only
 interested in comparing the length.
 
 ###### Example
-```
+```javascript
 var vector1 = new capsule.Vector(50, 50);
 var vector2 = new capsule.Vector(10, 10);
 
@@ -110,7 +110,7 @@ Vector.getDistanceBetween(vector1, vector2)
 * (**Number**) The squared distance between the two Vectors.
 
 ###### Example
-```
+```javascript
 if (Vector.getDistanceBetween2(a, b) > (10 * 10)) {
     // The distance between Vector a and b is greater than 10.
 }
