@@ -53,8 +53,8 @@ Gets or sets the y-component of the Vector.
 ***
 
 #### .length
-Gets or sets the length of the Vector. Changing the length to 0 will
-result in the Vector losing it's direction.
+Gets or sets the length of the Vector. Changing the length to `0`
+will result in the Vector losing it's direction.
 
 ##### Type: `Number`
 
