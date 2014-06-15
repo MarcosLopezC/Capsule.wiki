@@ -32,6 +32,13 @@ new capsule.List()
 
 ***
 
+#### .count
+Gets the number of items in the List.
+
+##### Type: `Number`
+
+***
+
 #### .add
 Add an object to the end of the List.
 
