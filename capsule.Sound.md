@@ -8,7 +8,7 @@ new capsule.Sound(path[, voices])
 ```
 
 ###### Parameters
-* `path` (**String**) The path to the sound file.
+* `path` (**String**) The path to the sound file to be loaded.
 * `voices` (**Number**) The number of simultaneous playing sounds. Defaults to `10`.
 
 ***
@@ -24,13 +24,12 @@ new capsule.Sound(path[, voices])
 
 ### Functions
 * [play](#play)
-* [pause](#pause)
 * [stop](#stop)
 
 ***
 
 #### .isReady
-Gets a value indicating whether the sound is ready to be played.
+Gets a value indicating whether the Sound is ready to be played.
 A sound is not ready until it loads completely.
 
 ##### Type: `Boolean`
@@ -38,14 +37,14 @@ A sound is not ready until it loads completely.
 ***
 
 #### .isPaused
-Gets a value indicating whether the sound is paused.
+Gets a value indicating whether the Sound is paused.
 
 ##### Type: `Boolean`
 
 ***
 
 #### .volume
-Gets or sets the volume of the sound.
+Gets or sets the playback volume of the Sound.
 The volume must be a `Number` is the range [0, 1].
 The highest volume is `1.0`.
 The lowest volume is `0.0`.
@@ -55,31 +54,19 @@ The lowest volume is `0.0`.
 ***
 
 #### .duration
-Gets the duration of the sound, in seconds.
+Gets the duration of the Sound, in seconds.
 
 ##### Type: `Number`
 
 ***
 
 #### .speed
-Gets or sets the speed of the sound.
+Gets or sets the playback speed of the Sound.
 A value of `1.0` represents normal speed.
 A value of `2.0` represents double speed.
 A value of `0.5` represents half speed.
 
 ##### Type: `Number`
-
-***
-
-#### .pause
-Pauses the sound.
-
-```
-.pause()
-```
-
-###### Returns
-* (**capsule.Sound**) Itself.
 
 ***
 
