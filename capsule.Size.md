@@ -8,14 +8,15 @@ new capsule.Size([width, height])
 ```
 
 ###### Parameters
-* `width` (**Number**) The initial width. Defaults to 0.
-* `height` (**Number**) The initial height. Defaults to 0.
+* `width` (**Number**) The initial width. Defaults to `0`.
+* `height` (**Number**) The initial height. Defaults to `0`.
 
 ***
 
 ### Properties
 * [width](#width)
 * [height](#height)
+* [isEmpty](#isempty)
 
 ***
 
@@ -27,6 +28,7 @@ new capsule.Size([width, height])
 
 #### .width
 Gets or sets the width, or the vertical component, of this instance.
+Must be a positive number.
 
 ##### Type: `Number`
 
@@ -34,8 +36,16 @@ Gets or sets the width, or the vertical component, of this instance.
 
 #### .height
 Gets or sets the height, or the horizontal component, of this instance.
+Must be a positive number.
 
 ##### Type: `Number`
+
+***
+
+#### .isEmpty
+Gets a value indicating whether the width and the height are equal to `0`.
+
+##### Type: `Boolean`
 
 ***
 
