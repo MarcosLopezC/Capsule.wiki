@@ -75,7 +75,7 @@ This does not clone the objects inside the list.
 ```
 
 ###### Returns
-* (**capsule.List**) Itself.
+* (**capsule.List**) A copy of this instance.
 
 ***
 
