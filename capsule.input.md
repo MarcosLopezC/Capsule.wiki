@@ -20,7 +20,7 @@ capsule.input.isButtonPressed(buttonCode)
 ###### Returns
 * (**Boolean**) A value indicating whether the button is pressed.
 
-######## Example
+###### Example
 ```javascript
 var isButtonPressed = capsule.input.isButtonPressed;
 var code = capsule.buttonCode;
