@@ -26,14 +26,14 @@ new capsule.Style()
 #### .fillStyle
 Gets or sets the fill (background) color.
 
-##### Type: `capsule.Color`
+##### Type: [[capsule.Color]]
 
 *** 
 
 #### .strokeColor
 Gets or sets the stroke (outline) color.
 
-##### Type: `capsule.Color`
+##### Type: [[capsule.Color]]
 
 ***
 
