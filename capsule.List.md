@@ -149,7 +149,7 @@ it returns the index of the first occurrence.
 * `item` (**\***) The item to locate in the List.
 
 ###### Returns
-* (**Number|undefined**) The index of the item or `undefined` if its not in the List.
+* (**Number | undefined**) The index of the item or `undefined` if its not in the List.
 
 ***
 
