@@ -15,6 +15,7 @@ Enumerates input device buttons.
 * `PAUSE_BREAK`
 * `CAPS_LOCK`
 * `ESCAPE`
+* `SPACE`
 * `INSERT`
 * `DELETE`
 * `PAGE_UP`
