@@ -8,9 +8,9 @@ new capsule.Rectangle([position, size, style])
 ```
 
 ###### Parameters
-* `position` (**capsule.Vector**) The initial position of the rectangle.
-* `size` (**capsule.Size**) The initial size of the rectangle.
-* `style` (**capsule.Style**) The initial style of the rectangle.
+* `position` (**[[capsule.Vector]]**) The initial position of the rectangle.
+* `size` (**[[capsule.Size]]**) The initial size of the rectangle.
+* `style` (**[[capsule.Style]]**) The initial style of the rectangle.
 
 ***
 
@@ -32,21 +32,21 @@ new capsule.Rectangle([position, size, style])
 #### .position
 Gets or sets the position of the rectangle.
 
-##### Type: `capsule.Position`
+##### Type: [[capsule.Vector]]
 
 ***
 
 #### .size
 Gets or sets the size of the rectangle.
 
-##### Type: `capsule.Size`
+##### Type: [[capsule.Size]]
 
 ***
 
 #### .style
 Gets or sets the style of the rectangle.
 
-##### Type: `capsule.Style`
+##### Type: [[capsule.Style]]
 
 ***
 
