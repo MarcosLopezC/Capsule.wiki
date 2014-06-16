@@ -8,9 +8,9 @@ new capsule.Circle([position, radius, style])
 ```
 
 ###### Parameters
-* `position` (**capsule.Vector**) The initial position of the circle. Optional.
+* `position` (**[[capsule.Vector]]**) The initial position of the circle. Optional.
 * `radius` (**Number**) The initial radius of the circle. Defaults to `1`.
-* `style` (**capsule.Style**) The initial style of the circle. Optional.
+* `style` (**[[capsule.Style]]**) The initial style of the circle. Optional.
 
 ***
 
@@ -32,7 +32,7 @@ new capsule.Circle([position, radius, style])
 #### .position
 Gets or sets the position of the circle.
 
-##### Type: `capsule.Vector`
+##### Type: [[capsule.Vector]]
 
 ***
 
@@ -46,7 +46,7 @@ Gets or sets the radius of the circle.
 #### .style
 Gets or sets the style of the circle.
 
-##### Type: `capsule.Style`
+##### Type: [[capsule.Style]]
 
 ***
 
