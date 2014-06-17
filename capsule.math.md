@@ -133,12 +133,12 @@ capsule.math.getRandomAngle()
 Gets a random integer in the range [`min`, `max`].
 
 ```
-capsule.math.getRandomInteger([min=0, max=1])
+capsule.math.getRandomInteger(min, max)
 ```
 
 ###### Parameters
-* `min` (**Number**) The lower bound of the range. Defaults to 0.
-* `max` (**Number**) The upper bound of the range. Defaults to 1.
+* `min` (**Number**) The lower bound of the range.
+* `max` (**Number**) The upper bound of the range.
 
 ###### Returns
 * (**Number**) A random integer in the given range.
@@ -149,12 +149,12 @@ capsule.math.getRandomInteger([min=0, max=1])
 Gets a random number in the range [`min`, `max`).
 
 ```
-capsule.math.getRandomNumber([min=0, max=1])
+capsule.math.getRandomNumber(min, max)
 ```
 
 ###### Parameters
-* `min` (**Number**) The lower bound of the range. Defaults to 0.
-* `max` (**Number**) The upper bound of the range. Defaults to 1.
+* `min` (**Number**) The lower bound of the range.
+* `max` (**Number**) The upper bound of the range.
 
 ###### Returns
 * (**Number**) A random number in the given range.
