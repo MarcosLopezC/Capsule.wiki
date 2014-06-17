@@ -162,7 +162,7 @@ capsule.math.getRandomNumber(min, max)
 ***
 
 #### .isBetween
-Determines whether the given `value` is in the range [`min`, `max].
+Determines whether the given `value` is in the range [`min`, `max`].
 
 ```
 capsule.math.isBetween(value, min, max)
