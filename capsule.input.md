@@ -27,6 +27,7 @@ Gets an array containing the state of all the buttons enumerated by [[capsule.bu
 The states are represented by a _Boolean_ value.
 **True** indicates that the button is being pressed.
 **False** indicates that the button is released.
+Changing the array will not cause side effects.
 
 ```
 capsule.input.getState()
