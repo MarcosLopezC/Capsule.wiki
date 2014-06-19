@@ -3,11 +3,14 @@ Provides functions and properties to run a game.
 ***
 
 ### Properties
+* [onStart](#onstart)
 * [onDraw](#ondraw)
 * [onUpdate](#onupdate)
 * [onResize](#onresize)
 * [isRunning](#isrunning)
 * [context](#context)
+* [elapsedTime](#elapsedtime)
+* [totalTime](#totaltime)
 * [isFullscreen](#isfullscreen)
 * [windowSize](#windowsize)
 
@@ -16,6 +19,15 @@ Provides functions and properties to run a game.
 ### Functions
 * [run](#run)
 * [stop](#stop)
+
+***
+
+#### .onStart
+Gets or sets the _start_ event handler.
+Changing this event handler while the game is running will result in an exception.
+The handler will be called with `capsule.game` as its argument.
+
+##### Type: `Function(capsule.game)`
 
 ***
 
@@ -62,6 +74,20 @@ Gets the current graphics context of the game.
 This property is always undefined if the game is not running.
 
 ##### Type: `CanvasRenderingContext2D`
+
+***
+
+#### .elapsedTime
+Gets the number of milliseconds that have elapsed since the last update.
+
+##### Type: `Number`
+
+***
+
+#### .totalTime
+Gets the number of milliseconds since the game started.
+
+##### Type: `Number`
 
 ***
 
