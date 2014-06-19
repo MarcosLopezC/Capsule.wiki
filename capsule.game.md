@@ -11,6 +11,7 @@ Provides functions and properties to run a game.
 * [context](#context)
 * [elapsedTime](#elapsedtime)
 * [totalTime](#totaltime)
+* [isRunningSlow](#isrunningslow)
 * [isFullscreen](#isfullscreen)
 * [windowSize](#windowsize)
 
@@ -88,6 +89,14 @@ Gets the number of milliseconds that have elapsed since the last update.
 Gets the number of milliseconds since the game started.
 
 ##### Type: `Number`
+
+***
+
+#### .isRunningSlowly
+Gets a value indicating whether the game is taking to long to update or draw.
+This property is always undefined if the game is not running.
+
+##### Type: `CanvasRenderingContext2D`
 
 ***
 
