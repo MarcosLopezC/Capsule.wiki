@@ -10,11 +10,11 @@ capsule.math is a collection of useful math functions and properties for game de
 
 ### Functions
 * [constrain](#constrain)
-* [getLinearInterpolation](#getlinearinterpolation)
-* [getModulus](#getmodulus)
-* [getRandomAngle](#getrandomangle)
-* [getRandomInteger](#getrandominteger)
-* [getRandomNumber](#getrandomnumber)
+* [linearInterpolation](#linearinterpolation)
+* [modulus](#modulus)
+* [randomAngle](#randomangle)
+* [randomInteger](#randominteger)
+* [randomNumber](#randomnumber)
 * [isBetween](#isbetween)
 * [map](#map)
 * [normalize](#normalize)
@@ -82,11 +82,11 @@ capsule.math.constrain(value, min, max)
 
 ***
 
-#### .getLinearInterpolation
+#### .linearInterpolation
 Computes the linear interpolation of a normal value over the range [`min`, `max`].
 
 ```
-capsule.math.getLinearInterpolation(value, min, max)
+capsule.math.linearInterpolation(value, min, max)
 ```
 
 ###### Parameters
@@ -99,13 +99,13 @@ capsule.math.getLinearInterpolation(value, min, max)
 
 ***
 
-#### .getModulus
+#### .modulus
 Divides the `dividend` by the `divisor` and returns the modulus.
 Unlike the remainder operator (`%`), this function returns the
 modulus, which is always a positive number.
 
 ```
-capsule.math.getModulus(dividend, divisor)
+capsule.math.modulus(dividend, divisor)
 ```
 
 ###### Parameters
@@ -117,11 +117,11 @@ capsule.math.getModulus(dividend, divisor)
 
 ***
 
-#### .getRandomAngle
-Gets a random angle, in radians.
+#### .randomAngle
+returns a random angle, in radians.
 
 ```
-capsule.math.getRandomAngle()
+capsule.math.randomAngle()
 ```
 
 ###### Returns
@@ -129,11 +129,11 @@ capsule.math.getRandomAngle()
 
 ***
 
-#### .getRandomInteger
-Gets a random integer in the range [`min`, `max`].
+#### .randomInteger
+Returns a random integer in the range [`min`, `max`].
 
 ```
-capsule.math.getRandomInteger(min, max)
+capsule.math.randomInteger(min, max)
 ```
 
 ###### Parameters
@@ -145,11 +145,11 @@ capsule.math.getRandomInteger(min, max)
 
 ***
 
-#### .getRandomNumber
-Gets a random number in the range [`min`, `max`).
+#### .randomNumber
+Returns a random number in the range [`min`, `max`).
 
 ```
-capsule.math.getRandomNumber(min, max)
+capsule.math.randomNumber(min, max)
 ```
 
 ###### Parameters
