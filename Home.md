@@ -1,5 +1,7 @@
 Welcome to the Capsule wiki!
 
+_**Note**: This documentation only applies to v0.1.x._
+
 The Capsule Framework consists of the following objects:
 
 * [[buttonCode|capsule.buttonCode]]
